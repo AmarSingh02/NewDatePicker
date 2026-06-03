@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import "./DatePicker.css";
+import "./App.css";
 
 const DatePicker = () => {
   const [mode, setMode] = useState<"single" | "range">("single");
