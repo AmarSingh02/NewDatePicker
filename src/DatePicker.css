@@ -1,0 +1,33 @@
+.picker-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  width: 100%;
+  font-family: poppins, sans-serif;
+}
+
+.picker-grid button {
+  border: 1px solid #ddd;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 8px;
+  background: white;
+}
+
+.picker-grid button.active {
+  background: #2563eb;
+  color: white;
+}
+
+.date-input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+@media (max-width: 768px) {
+  .picker-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
